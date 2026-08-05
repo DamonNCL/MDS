@@ -1,0 +1,18 @@
+{
+  "name": "shopify-a11y-audit-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WCAG 2.1 AA scanner, baseline diff and merge utilities for a Shopify storefront",
+  "scripts": {
+    "discover": "node discover.mjs",
+    "scan": "node scan.mjs",
+    "compare": "node compare.mjs",
+    "merge": "node merge.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.12.1",
+    "playwright": "^1.62.1"
+  },
+  "engines": { "node": ">=18" }
+}
